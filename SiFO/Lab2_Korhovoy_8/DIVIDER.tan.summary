@@ -1,0 +1,46 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 13.082 ns
+From           : divider_block_3:inst1|lpm_counter0:inst|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[1]
+To             : DCa[11]
+From Clock     : clk
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Clock Setup: 'clk'
+Slack          : 190.774 ns
+Required Time  : 5.00 MHz ( period = 200.000 ns )
+Actual Time    : N/A
+From           : divider_block_2:inst2|lpm_counter4:inst|lpm_counter:lpm_counter_component|cntr_s3i:auto_generated|safe_q[0]
+To             : divider_block_2:inst2|lpm_counter3:inst9|lpm_counter:lpm_counter_component|cntr_8oi:auto_generated|safe_q[0]
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Clock Hold: 'clk'
+Slack          : 0.032 ns
+Required Time  : 5.00 MHz ( period = 200.000 ns )
+Actual Time    : N/A
+From           : divider_block_3:inst1|lpm_counter0:inst|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]
+To             : divider_block_3:inst1|lpm_counter0:inst|lpm_counter:lpm_counter_component|cntr_qlh:auto_generated|safe_q[0]
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 0
+
+--------------------------------------------------------------------------------------
+

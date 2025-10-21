@@ -1,0 +1,16 @@
+|DIVIDER_block_1
+clk_in <= inst13.DB_MAX_OUTPUT_PORT_TYPE
+clk => inst11.CLK
+clk => inst7.CLK
+clk => inst8.CLK
+clk => inst13.CLK
+
+
+|DIVIDER_block_1|LPM_CONSTANT:inst10
+result[0] <= <VCC>
+
+
+|DIVIDER_block_1|LPM_CONSTANT:inst3
+result[0] <= result[0]~0.DB_MAX_OUTPUT_PORT_TYPE
+
+

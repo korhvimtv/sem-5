@@ -1,0 +1,116 @@
+Quartus II
+Version 9.1 Build 222 10/21/2009 SJ Web Edition
+7
+3500
+OFF
+OFF
+OFF
+ON
+ON
+ON
+FV_OFF
+Level2
+0
+0
+VRSM_ON
+VHSM_ON
+0
+-- Start Library Paths --
+-- End Library Paths --
+-- Start VHDL Libraries --
+-- End VHDL Libraries --
+# entity
+LPM_CONSTANT
+# storage
+db|DIVIDER_block_1.(1).cnf
+db|DIVIDER_block_1.(1).cnf
+# case_insensitive
+# source_file
+|quartus|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+1
+PARAMETER_UNSIGNED_BIN
+USR
+LPM_CVALUE
+1
+PARAMETER_UNSIGNED_BIN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_t64
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result0
+-1
+3
+}
+# hierarchies {
+lpm_constant:inst10
+}
+# macro_sequence
+
+# end
+# entity
+LPM_CONSTANT
+# storage
+db|DIVIDER_block_1.(2).cnf
+db|DIVIDER_block_1.(2).cnf
+# case_insensitive
+# source_file
+|quartus|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+1
+PARAMETER_UNSIGNED_BIN
+USR
+LPM_CVALUE
+1
+PARAMETER_UNSIGNED_BIN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_ug3
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+lpm_constant:inst3
+}
+# macro_sequence
+
+# end
+# entity
+DIVIDER_block_1
+# storage
+db|DIVIDER_block_1.(0).cnf
+db|DIVIDER_block_1.(0).cnf
+# case_insensitive
+# source_file
+divider_block_1.bdf
+bdd79be94c949d6756a387eda39c51d3
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+|
+}
+# macro_sequence
+
+# end
+# complete
+

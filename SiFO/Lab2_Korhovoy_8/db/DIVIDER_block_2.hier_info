@@ -1,0 +1,106 @@
+|DIVIDER_block_2
+clk_D <= lpm_compare2:inst1.agb
+clk_in => inst2.IN0
+clk_in => inst11.CLK
+clk_in => inst7.CLK
+clk_in => inst8.CLK
+
+
+|DIVIDER_block_2|lpm_compare2:inst1
+dataa[0] => lpm_compare:lpm_compare_component.dataa[0]
+dataa[1] => lpm_compare:lpm_compare_component.dataa[1]
+dataa[2] => lpm_compare:lpm_compare_component.dataa[2]
+agb <= lpm_compare:lpm_compare_component.agb
+
+
+|DIVIDER_block_2|lpm_compare2:inst1|lpm_compare:lpm_compare_component
+dataa[0] => cmpr_j8j:auto_generated.dataa[0]
+dataa[1] => cmpr_j8j:auto_generated.dataa[1]
+dataa[2] => cmpr_j8j:auto_generated.dataa[2]
+datab[0] => cmpr_j8j:auto_generated.datab[0]
+datab[1] => cmpr_j8j:auto_generated.datab[1]
+datab[2] => cmpr_j8j:auto_generated.datab[2]
+clock => ~NO_FANOUT~
+aclr => ~NO_FANOUT~
+clken => ~NO_FANOUT~
+alb <= <GND>
+aeb <= <GND>
+agb <= cmpr_j8j:auto_generated.agb
+aleb <= <GND>
+aneb <= <GND>
+ageb <= <GND>
+
+
+|DIVIDER_block_2|lpm_compare2:inst1|lpm_compare:lpm_compare_component|cmpr_j8j:auto_generated
+agb <= agb_int.DB_MAX_OUTPUT_PORT_TYPE
+dataa[0] => op_1.IN6
+dataa[1] => op_1.IN4
+dataa[2] => op_1.IN2
+datab[0] => op_1.IN5
+datab[1] => op_1.IN3
+datab[2] => op_1.IN1
+
+
+|DIVIDER_block_2|lpm_counter1:inst
+aclr => lpm_counter:lpm_counter_component.aclr
+clock => lpm_counter:lpm_counter_component.clock
+q[0] <= lpm_counter:lpm_counter_component.q[0]
+q[1] <= lpm_counter:lpm_counter_component.q[1]
+q[2] <= lpm_counter:lpm_counter_component.q[2]
+
+
+|DIVIDER_block_2|lpm_counter1:inst|lpm_counter:lpm_counter_component
+clock => cntr_r3i:auto_generated.clock
+clk_en => ~NO_FANOUT~
+cnt_en => ~NO_FANOUT~
+updown => ~NO_FANOUT~
+aclr => cntr_r3i:auto_generated.aclr
+aset => ~NO_FANOUT~
+aconst => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sconst => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+data[0] => ~NO_FANOUT~
+data[1] => ~NO_FANOUT~
+data[2] => ~NO_FANOUT~
+cin => ~NO_FANOUT~
+q[0] <= cntr_r3i:auto_generated.q[0]
+q[1] <= cntr_r3i:auto_generated.q[1]
+q[2] <= cntr_r3i:auto_generated.q[2]
+cout <= <GND>
+eq[0] <= <GND>
+eq[1] <= <GND>
+eq[2] <= <GND>
+eq[3] <= <GND>
+eq[4] <= <GND>
+eq[5] <= <GND>
+eq[6] <= <GND>
+eq[7] <= <GND>
+eq[8] <= <GND>
+eq[9] <= <GND>
+eq[10] <= <GND>
+eq[11] <= <GND>
+eq[12] <= <GND>
+eq[13] <= <GND>
+eq[14] <= <GND>
+eq[15] <= <GND>
+
+
+|DIVIDER_block_2|lpm_counter1:inst|lpm_counter:lpm_counter_component|cntr_r3i:auto_generated
+aclr => counter_reg_bit1a[2].ACLR
+aclr => counter_reg_bit1a[1].ACLR
+aclr => counter_reg_bit1a[0].ACLR
+clock => counter_reg_bit1a[2].CLK
+clock => counter_reg_bit1a[1].CLK
+clock => counter_reg_bit1a[0].CLK
+q[0] <= counter_reg_bit1a[0].REGOUT
+q[1] <= counter_reg_bit1a[1].REGOUT
+q[2] <= counter_reg_bit1a[2].REGOUT
+
+
+|DIVIDER_block_2|LPM_CONSTANT:inst10
+result[0] <= <VCC>
+
+

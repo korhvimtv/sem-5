@@ -1,0 +1,124 @@
+GED
+
+	Undo Commands
+	     1.	Properties
+	     2.	Properties
+	     3.	Properties
+	     4.	Properties
+	     5.	Properties
+	     6.	Properties
+	     7.	Properties
+	     8.	Properties
+	     9.	Properties
+	    10.	Properties
+	    11.	Properties
+	    12.	Properties
+	    13.	Properties
+	    14.	Properties
+	    15.	Properties
+	    16.	Properties
+	    17.	Properties
+	    18.	Properties
+	    19.	Properties
+	    20.	Properties
+	    21.	Properties
+	    22.	Properties
+	    23.	Properties
+	    24.	Delete
+	    25.	Delete
+	    26.	Delete
+	    27.	Delete
+	    28.	Delete
+	    29.	Delete
+	    30.	Insert Node
+	    31.	Insert Node
+	    32.	Resize
+	    33.	Resize
+	    34.	Insert Node
+	    35.	Insert Node
+	    36.	Delete
+	    37.	Delete
+	    38.	Resize
+	    39.	Node Line Style
+	    40.	Insert Node
+	    41.	Resize
+	    42.	Resize
+	    43.	Move
+	    44.	Insert Node
+	    45.	Insert Node
+	    46.	Insert Node
+	    47.	Insert Node
+	    48.	Insert Node
+	    49.	Insert Node
+	    50.	Insert Node
+	    51.	Insert Node
+	    52.	Insert Node
+	    53.	Insert Node
+	    54.	Insert Node
+	    55.	Insert Node
+	    56.	Insert Node
+	    57.	Move
+	    58.	Move
+	    59.	Move
+	    60.	Move
+	    61.	Insert Node
+	    62.	Insert Node
+	    63.	Insert Node
+	    64.	Insert Node
+	    65.	Insert Node
+	    66.	Insert Node
+	    67.	Move
+	    68.	Move
+	    69.	Move
+	    70.	Move
+	    71.	Insert Node
+	    72.	Insert Node
+	    73.	Insert Node
+	    74.	Insert Node
+	    75.	Resize
+
+
+WED
+
+	Undo Commands
+	     1.	Move Time Bar
+			 ***  *** 
+	     2.	Move Time Bar
+			 ***  *** 
+	     3.	Clock
+	     4.	Clock
+	     5.	Clock
+	     6.	Clock
+	     7.	Clock
+	     8.	Clock
+	     9.	Clock
+	    10.	Clock
+	    11.	Clock
+	    12.	Clock
+	    13.	Clock
+	    14.	Drop Node
+			 *** 
+	    15.	Drop Node
+			 *** 
+	    16.	Insert Node or Bus
+	    17.	Edit Waveform
+	    18.	Drop Node
+			 *** 
+	    19.	Insert Node or Bus
+	    20.	Insert Node or Bus
+	    21.	Insert Node or Bus
+	    22.	Insert Node or Bus
+	    23.	Insert Node or Bus
+	    24.	Insert Node or Bus
+	    25.	Insert Node or Bus
+	    26.	Insert Node or Bus
+	    27.	Insert Node or Bus
+	    28.	Delete Node, Bus or Waveform Divider
+	    29.	Edit Node Name
+			 *** 
+	    30.	Insert Node or Bus
+	    31.	Insert Node or Bus
+	    32.	Insert Node or Bus
+	    33.	Insert Node or Bus
+
+

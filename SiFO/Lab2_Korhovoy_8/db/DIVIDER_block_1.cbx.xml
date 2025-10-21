@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="DIVIDER_block_1">
+		<CBX_INST_ENTRY INSTANCE_NAME="|DIVIDER_block_1|LPM_CONSTANT:inst10" CBX_FILE_NAME="lpm_constant_t64.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|DIVIDER_block_1|LPM_CONSTANT:inst3" CBX_FILE_NAME="lpm_constant_ug3.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

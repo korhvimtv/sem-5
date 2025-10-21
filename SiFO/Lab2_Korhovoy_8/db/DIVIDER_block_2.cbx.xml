@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="DIVIDER_block_2">
+		<CBX_INST_ENTRY INSTANCE_NAME="|DIVIDER_block_2|LPM_CONSTANT:inst10" CBX_FILE_NAME="lpm_constant_t64.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|DIVIDER_block_2|lpm_compare2:inst1|lpm_compare:lpm_compare_component" CBX_FILE_NAME="cmpr_j8j.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|DIVIDER_block_2|lpm_counter1:inst|lpm_counter:lpm_counter_component" CBX_FILE_NAME="cntr_r3i.tdf"/>
+	</PROJECT>
+</LOG_ROOT>
